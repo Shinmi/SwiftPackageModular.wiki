@@ -19,6 +19,12 @@ Dependency managers perform some handy functions, including:
 2. Cocoapods
 CocoaPods adds complexity to the app development and the library distribution processes:
 
-> Libraries must create, update and host Podspec files. App developers must write their own if none exist for a library they wish to use.
-> When adding pods to a project, CocoaPods creates a new Xcode project with a target for each individual pod, plus a workspace to contain them. You have to use the workspace and trust that the CocoaPods project works. You also have to maintain those extra build settings.
-> CocoaPods uses a centralized Podspecs repository. This can disappear or become inaccessible, causing problems.
+* > Libraries must create, update and host Podspec files. App developers must write their own if none exist for a library they wish to use.
+* > When adding pods to a project, CocoaPods creates a new Xcode project with a target for each individual pod, plus a workspace to contain them. You have to use the workspace and trust that the CocoaPods project works. You also have to maintain those extra build settings.
+* > CocoaPods uses a centralized Podspecs repository. This can disappear or become inaccessible, causing problems.
+
+3. Swift Package Manager
+The Swift Package Manager is a tool for managing the distribution of Swift code.
+
+* > It doesn’t support sharing already built binaries, only the source code of your packages
+* > SPM supports adding source code to frameworks, but not resources like images or other data files.
