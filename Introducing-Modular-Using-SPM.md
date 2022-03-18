@@ -15,3 +15,10 @@ Dependency managers perform some handy functions, including:
 * > Simplifying and standardizing the process of fetching third-party code and incorporating it into your project. Without this tool, you’d do this by manually copying source code files, dropping in pre-compiled binaries or using a mechanism like Git submodules.
 * > Making it easier to update third-party libraries in the future. Imagine having to visit each dependency’s GitHub page, download the source, and place it into your project every time there’s an update.
 * > Selecting appropriate and compatible versions of each dependency you use. For instance, manually adding dependencies can get tricky when they depend on one another or share another dependency.
+
+2. Cocoapods
+CocoaPods adds complexity to the app development and the library distribution processes:
+
+> Libraries must create, update and host Podspec files. App developers must write their own if none exist for a library they wish to use.
+> When adding pods to a project, CocoaPods creates a new Xcode project with a target for each individual pod, plus a workspace to contain them. You have to use the workspace and trust that the CocoaPods project works. You also have to maintain those extra build settings.
+> CocoaPods uses a centralized Podspecs repository. This can disappear or become inaccessible, causing problems.
