@@ -1,8 +1,8 @@
 ## Dependencies Manager
 
-There are many kinds of methods to import your library from package manager such as Carthage, Cocoapods, Accio, Swift Package Manager, or manually
+There are many kinds of methods to import your library from Dependencies manager such as Carthage, Cocoapods, Accio, Swift Package Manager, or manually
 
-What is package manager? ... is a collection of software tools that automates the process of installing, upgrading, configuring, and removing computer programs. _definition from wiki_
+What is Dependencies manager? ... is a collection of software tools that automates the process of installing, upgrading, configuring, and removing computer programs. _definition from wiki_
 
 One of the great things about iOS development is the wide range of third-party libraries available to use. If you’ve tried some of these libraries, you know the value of using someone else’s code instead of reinventing the wheel.
 
